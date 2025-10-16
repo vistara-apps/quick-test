@@ -1,0 +1,36 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Quick Test",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://quicktest-7kqp.vercel.app",
+    "imageUrl": "https://quick-test.vercel.app/image.png",
+    "splashImageUrl": "https://quick-test.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "webhookUrl": "https://quicktest-7kqp.vercel.app/api/webhook",
+    "subtitle": "Built with Zara",
+    "description": "Quick Test is a Base Mini App built with Zara.",
+    "screenshotUrls": [
+      "https://quick-test.vercel.app/screenshot1.png",
+      "https://quick-test.vercel.app/screenshot2.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "heroImageUrl": "https://quick-test.vercel.app/hero.png",
+    "tagline": "Quick Test",
+    "buttonTitle": "Open mini app",
+    "ogTitle": "Quick Test",
+    "ogDescription": "Quick Test is a Base Mini App built with Zara.",
+    "ogImageUrl": "https://quick-test.vercel.app/og-image.png",
+    "castShareUrl": "https://warpcast.com/~/compose?text=Check+out+Quick%20Test+at+https%3A%2F%2Fquick-test.vercel.app"
+  }
+}
